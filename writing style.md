@@ -1,0 +1,3 @@
+style of writing is ineffecient and has alot of extra text that doesn't have to do with the explanation, i just want the core of the text not the hey check this piece of writing it looks cool, pure information, eficiency and to the point no repetition, information is given in the purest form, once
+
+(take holisitic meaning of what i said with no explicity splitting of query and answer please, make your answers complete and not missing basic information about the subject, have a glossary where you indicate what symbols mean or reminders on what does x mean )

@@ -1,0 +1,8 @@
+day 5 excercise 2, vectorization of the IOU matrix
+day 5 excercise 2, use of 
+i, j = np.meshgrid(np.arange(len(a)), np.arange(len(b)))
+    i, j = i.reshape(-1), j.reshape(-1)  # each shape (9,)
+
+    pairs = np.stack([a[i], b[j]], axis=1)
+
+to form an array of pairs from two arrays
